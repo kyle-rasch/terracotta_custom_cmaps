@@ -1,0 +1,2 @@
+FROM --platform=linux/amd64 243413538683.dkr.ecr.us-east-1.amazonaws.com/terracottatif:latest
+RUN /var/lang/bin/python -c "import sys; print('PYVER=' + f'{sys.version_info.major}.{sys.version_info.minor}')"
